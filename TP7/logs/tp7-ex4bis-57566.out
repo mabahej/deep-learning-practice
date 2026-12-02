@@ -1,0 +1,85 @@
+entraînement : 4672 images (80 classes), validation : 1192 images, test : 5924 images
+époque  1  perte 0.2305  R@1 val 0.8414  7.6 s
+époque  2  perte 0.2093  R@1 val 0.8515  5.2 s
+époque  3  perte 0.2053  R@1 val 0.8507  5.4 s
+époque  4  perte 0.2024  R@1 val 0.8515  5.2 s
+époque  5  perte 0.2004  R@1 val 0.8633  5.3 s
+époque  6  perte 0.1980  R@1 val 0.8658  5.0 s
+époque  7  perte 0.1946  R@1 val 0.8389  5.2 s
+époque  8  perte 0.1896  R@1 val 0.8398  5.2 s
+époque  9  perte 0.1780  R@1 val 0.8272  5.2 s
+époque 10  perte 0.1634  R@1 val 0.8087  5.4 s
+époque 11  perte 0.1503  R@1 val 0.8205  5.2 s
+époque 12  perte 0.1432  R@1 val 0.8171  5.1 s
+époque 13  perte 0.1342  R@1 val 0.8230  5.3 s
+époque 14  perte 0.1319  R@1 val 0.8305  5.3 s
+époque 15  perte 0.1346  R@1 val 0.8322  5.3 s
+{'tag': 'triplet-s1', 'loss': 'triplet', 'epochs': 15, 'best_epoch': 6, 'seed': 1, 'margin': 0.2, 'arc_s': 30.0, 'arc_m': 0.3, 'R1_val': 0.8658, 'R@1': 0.4769, 'R@2': 0.605, 'R@4': 0.7211, 'R@8': 0.8249, 'R1_train_classes': 0.7583, 'total_min': 1.5}
+entraînement : 4672 images (80 classes), validation : 1192 images, test : 5924 images
+époque  1  perte 12.9151  R@1 val 0.8406  5.7 s
+époque  2  perte 8.1344  R@1 val 0.8473  4.1 s
+époque  3  perte 5.6229  R@1 val 0.8574  4.1 s
+époque  4  perte 4.4441  R@1 val 0.8708  4.2 s
+époque  5  perte 3.7211  R@1 val 0.8591  4.2 s
+époque  6  perte 3.3002  R@1 val 0.8498  4.2 s
+époque  7  perte 3.0190  R@1 val 0.8532  4.1 s
+époque  8  perte 2.6085  R@1 val 0.8607  4.2 s
+époque  9  perte 2.2725  R@1 val 0.8591  4.2 s
+époque 10  perte 2.0025  R@1 val 0.8523  4.5 s
+époque 11  perte 1.8593  R@1 val 0.8633  4.1 s
+époque 12  perte 1.7644  R@1 val 0.8574  4.1 s
+époque 13  perte 1.6393  R@1 val 0.8549  4.1 s
+époque 14  perte 1.7109  R@1 val 0.8599  4.1 s
+époque 15  perte 1.6061  R@1 val 0.8591  4.2 s
+{'tag': 'arcface-s1', 'loss': 'arcface', 'epochs': 15, 'best_epoch': 4, 'seed': 1, 'margin': 0.2, 'arc_s': 30.0, 'arc_m': 0.3, 'R1_val': 0.8708, 'R@1': 0.4775, 'R@2': 0.5964, 'R@4': 0.7169, 'R@8': 0.8201, 'R1_train_classes': 0.841, 'total_min': 1.2}
+entraînement : 4672 images (80 classes), validation : 1192 images, test : 5924 images
+époque  1  perte 18.2782  R@1 val 0.8482  5.2 s
+époque  2  perte 13.1902  R@1 val 0.8599  4.1 s
+époque  3  perte 10.2036  R@1 val 0.8607  4.1 s
+époque  4  perte 8.0063  R@1 val 0.8523  4.0 s
+époque  5  perte 7.0905  R@1 val 0.8666  4.1 s
+époque  6  perte 6.3093  R@1 val 0.8565  4.1 s
+époque  7  perte 5.6073  R@1 val 0.8523  4.1 s
+époque  8  perte 5.2486  R@1 val 0.8557  4.1 s
+époque  9  perte 4.6858  R@1 val 0.8414  4.0 s
+époque 10  perte 4.4178  R@1 val 0.8314  4.1 s
+époque 11  perte 3.8559  R@1 val 0.8372  4.1 s
+époque 12  perte 3.8047  R@1 val 0.8372  4.1 s
+époque 13  perte 3.7757  R@1 val 0.8347  4.2 s
+époque 14  perte 3.7132  R@1 val 0.8364  4.2 s
+époque 15  perte 3.7598  R@1 val 0.8347  4.4 s
+{'tag': 'arcface-m05', 'loss': 'arcface', 'epochs': 15, 'best_epoch': 5, 'seed': 0, 'margin': 0.2, 'arc_s': 30.0, 'arc_m': 0.5, 'R1_val': 0.8666, 'R@1': 0.4885, 'R@2': 0.6123, 'R@4': 0.7242, 'R@8': 0.8207, 'R1_train_classes': 0.8637, 'total_min': 1.2}
+entraînement : 4672 images (80 classes), validation : 1192 images, test : 5924 images
+époque  1  perte 0.2311  R@1 val 0.8037  5.9 s
+époque  2  perte 0.2109  R@1 val 0.8129  5.2 s
+époque  3  perte 0.2079  R@1 val 0.8221  6.0 s
+époque  4  perte 0.2056  R@1 val 0.8339  5.9 s
+époque  5  perte 0.2045  R@1 val 0.8398  6.1 s
+époque  6  perte 0.2034  R@1 val 0.8423  6.3 s
+époque  7  perte 0.2022  R@1 val 0.8473  6.0 s
+époque  8  perte 0.2020  R@1 val 0.8507  6.2 s
+époque  9  perte 0.2009  R@1 val 0.8540  6.1 s
+époque 10  perte 0.2006  R@1 val 0.8557  6.0 s
+époque 11  perte 0.1999  R@1 val 0.8515  6.3 s
+époque 12  perte 0.1995  R@1 val 0.8582  6.2 s
+époque 13  perte 0.1994  R@1 val 0.8641  6.3 s
+époque 14  perte 0.1996  R@1 val 0.8523  6.4 s
+époque 15  perte 0.1990  R@1 val 0.8591  6.3 s
+{'tag': 'triplet-lr3e5', 'loss': 'triplet', 'epochs': 15, 'best_epoch': 13, 'seed': 0, 'margin': 0.2, 'arc_s': 30.0, 'arc_m': 0.3, 'R1_val': 0.8641, 'R@1': 0.4929, 'R@2': 0.6237, 'R@4': 0.7436, 'R@8': 0.842, 'R1_train_classes': 0.7568, 'total_min': 1.7}
+entraînement : 4672 images (80 classes), validation : 1192 images, test : 5924 images
+époque  1  perte 13.3305  R@1 val 0.8280  7.9 s
+époque  2  perte 8.7938  R@1 val 0.8515  5.7 s
+époque  3  perte 6.7417  R@1 val 0.8658  6.3 s
+époque  4  perte 5.3239  R@1 val 0.8649  6.3 s
+époque  5  perte 4.7638  R@1 val 0.8716  6.5 s
+époque  6  perte 4.3664  R@1 val 0.8658  6.2 s
+époque  7  perte 3.9718  R@1 val 0.8666  6.5 s
+époque  8  perte 3.8315  R@1 val 0.8691  6.1 s
+époque  9  perte 3.4569  R@1 val 0.8725  5.9 s
+époque 10  perte 3.2992  R@1 val 0.8750  5.8 s
+époque 11  perte 3.0363  R@1 val 0.8742  6.2 s
+époque 12  perte 3.0463  R@1 val 0.8708  5.9 s
+époque 13  perte 3.0683  R@1 val 0.8716  6.2 s
+époque 14  perte 3.0090  R@1 val 0.8691  5.6 s
+époque 15  perte 3.0114  R@1 val 0.8700  6.1 s
+{'tag': 'arcface-lr3e5', 'loss': 'arcface', 'epochs': 15, 'best_epoch': 10, 'seed': 0, 'margin': 0.2, 'arc_s': 30.0, 'arc_m': 0.3, 'R1_val': 0.875, 'R@1': 0.5037, 'R@2': 0.6308, 'R@4': 0.7451, 'R@8': 0.8425, 'R1_train_classes': 0.8604, 'total_min': 1.7}

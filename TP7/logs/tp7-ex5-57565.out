@@ -1,0 +1,22 @@
+CIFAR-10 : random
+CIFAR-10 : simclr-e30
+CIFAR-10 : teacher-ep500
+CIFAR-10 : sup-e30
+[triplet] requête Sage Thrasher → Western Wood Pewee, Black throated Sparrow, Rock Wren, Sayornis, Louisiana Waterthrush
+[triplet] requête Common Yellowthroat → Myrtle Warbler, Common Yellowthroat, Golden winged Warbler, Golden winged Warbler, Common Yellowthroat
+[triplet] requête Red eyed Vireo → Warbling Vireo, Warbling Vireo, Warbling Vireo, Warbling Vireo, Warbling Vireo
+[triplet] requête American Redstart → Magnolia Warbler, Common Yellowthroat, Magnolia Warbler, Nashville Warbler, Nashville Warbler
+[triplet] requête White crowned Sparrow → White throated Sparrow, Grasshopper Sparrow, Northern Waterthrush, Louisiana Waterthrush, Grasshopper Sparrow
+[triplet] requête Hooded Warbler → Common Yellowthroat, Common Yellowthroat, Common Yellowthroat, Common Yellowthroat, Kentucky Warbler
+[triplet] requête Cape May Warbler → Prairie Warbler, Blue winged Warbler, Pine Warbler, Wilson Warbler, Yellow Warbler
+[triplet] requête Blue headed Vireo → Philadelphia Vireo, Worm eating Warbler, Blue headed Vireo, Red eyed Vireo, Blue headed Vireo
+CUB : triplet, 3121 échecs en Recall@1 sur 5924 requêtes
+[arcface] requête Blue headed Vireo → Black capped Vireo, Blue headed Vireo, Black capped Vireo, Blue headed Vireo, Black capped Vireo
+[arcface] requête White eyed Vireo → Blue headed Vireo, Blue headed Vireo, Blue headed Vireo, White eyed Vireo, White eyed Vireo
+[arcface] requête Geococcyx → Black Tern, Rock Wren, Bank Swallow, Black capped Vireo, Rock Wren
+[arcface] requête Bank Swallow → Tree Swallow, Bank Swallow, Western Wood Pewee, Sayornis, Bewick Wren
+[arcface] requête Magnolia Warbler → Vesper Sparrow, Cape May Warbler, Henslow Sparrow, Baird Sparrow, Pine Warbler
+[arcface] requête Golden winged Warbler → Tree Sparrow, Black throated Sparrow, Golden winged Warbler, White crowned Sparrow, Golden winged Warbler
+[arcface] requête Red eyed Vireo → Worm eating Warbler, Blue headed Vireo, Black capped Vireo, Red eyed Vireo, Warbling Vireo
+[arcface] requête Black Tern → White necked Raven, Black Tern, Black Tern, Bewick Wren, Black Tern
+CUB : arcface, 3044 échecs en Recall@1 sur 5924 requêtes
