@@ -1,0 +1,8 @@
+{'tag': 'pop', 'model': 'pop', 'split': 'llo', 'R@10': 0.0353, 'NDCG@10': 0.0173, 'R@20': 0.0636, 'NDCG@20': 0.0244, 'HR@10_s100': 0.4363, 'avg_pop': 0.4163, 'coverage': 0.0534, 'pct_popular': 1.0, 'dGAP_N': 2.8355, 'dGAP_D': 1.6637, 'dGAP_B': 1.0338, 'R@20_tail': 0.0}
+1.4 s
+pop-nofilter {'R@10': 0.0164, 'NDCG@10': 0.0085, 'R@20': 0.0363, 'NDCG@20': 0.0135}
+0.2 s
+const {'R@10': 0.0, 'NDCG@10': 0.0, 'R@20': 0.0, 'NDCG@20': 0.0}
+0.2 s
+const-optimistic {'R@10': 1.0, 'NDCG@10': 1.0, 'R@20': 1.0, 'NDCG@20': 1.0}
+0.2 s

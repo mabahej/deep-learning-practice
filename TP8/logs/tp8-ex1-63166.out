@@ -1,0 +1,28 @@
+notes lues : 1000209, films décrits : 3883, utilisateurs décrits : 6040
+utilisateurs 6040, films 3706, interactions 1000209, densité 0.0447
+interactions par utilisateur : min 20, médiane 96, max 2314
+part des interactions captée par les 20 % de films les plus vus : 0.652
+interactions consécutives d'un même utilisateur à la même seconde : 0.532
+utilisateurs dont les deux derniers films ont la même date : 0.421
+entraînement 988129, validation 6040 utilisateurs, test 6040 utilisateurs
+utilisateurs de test sans aucune interaction d'entraînement (cold-start) : 0
+écrit : ./data/ml1m_llo.pt | genres les plus fréquents : [('Drama', 1603), ('Comedy', 1200), ('Action', 503)]
+notes lues : 1000209, films décrits : 3883, utilisateurs décrits : 6040
+utilisateurs 6040, films 3706, interactions 1000209, densité 0.0447
+interactions par utilisateur : min 20, médiane 96, max 2314
+part des interactions captée par les 20 % de films les plus vus : 0.652
+interactions consécutives d'un même utilisateur à la même seconde : 0.532
+utilisateurs dont les deux derniers films ont la même date : 0.421
+T_val = 975768738, T_test = 978133376 (quantiles 0.8 et 0.9 des dates)
+entraînement 800164, validation 523 utilisateurs, test 1180 utilisateurs
+utilisateurs de test sans aucune interaction d'entraînement (cold-start) : 171
+écrit : ./data/ml1m_global.pt | genres les plus fréquents : [('Drama', 1603), ('Comedy', 1200), ('Action', 503)]
+notes lues : 1000209, films décrits : 3883, utilisateurs décrits : 6040
+utilisateurs 6038, films 3533, interactions 575281, densité 0.0270
+interactions par utilisateur : min 1, médiane 58, max 1435
+part des interactions captée par les 20 % de films les plus vus : 0.728
+interactions consécutives d'un même utilisateur à la même seconde : 0.430
+utilisateurs dont les deux derniers films ont la même date : 0.315
+entraînement 563211, validation 6035 utilisateurs, test 6035 utilisateurs
+utilisateurs de test sans aucune interaction d'entraînement (cold-start) : 0
+écrit : data_r4/ml1m_llo.pt | genres les plus fréquents : [('Drama', 1603), ('Comedy', 1200), ('Action', 503)]

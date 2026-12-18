@@ -1,0 +1,168 @@
+époque  1  perte 0.6844  NDCG@10 val 0.0121  paires faciles 0.088  3.9 s
+époque  2  perte 0.4704  NDCG@10 val 0.0195  paires faciles 0.246  1.6 s
+époque  3  perte 0.4239  NDCG@10 val 0.0236  paires faciles 0.294  1.7 s
+époque  4  perte 0.4036  NDCG@10 val 0.0256  paires faciles 0.310  1.7 s
+époque  5  perte 0.3920  NDCG@10 val 0.0282  paires faciles 0.315  1.7 s
+époque  6  perte 0.3840  NDCG@10 val 0.0291  paires faciles 0.320  1.8 s
+époque  7  perte 0.3785  NDCG@10 val 0.0315  paires faciles 0.320  1.8 s
+époque  8  perte 0.3747  NDCG@10 val 0.0291  paires faciles 0.321  1.8 s
+époque  9  perte 0.3714  NDCG@10 val 0.0318  paires faciles 0.321  1.8 s
+époque 10  perte 0.3692  NDCG@10 val 0.0322  paires faciles 0.322  1.7 s
+époque 11  perte 0.3669  NDCG@10 val 0.0334  paires faciles 0.322  1.7 s
+époque 12  perte 0.3642  NDCG@10 val 0.0336  paires faciles 0.323  1.7 s
+époque 13  perte 0.3624  NDCG@10 val 0.0358  paires faciles 0.322  1.6 s
+époque 14  perte 0.3615  NDCG@10 val 0.0355  paires faciles 0.322  1.7 s
+époque 15  perte 0.3598  NDCG@10 val 0.0356  paires faciles 0.323  1.8 s
+époque 16  perte 0.3592  NDCG@10 val 0.0341  paires faciles 0.322  1.7 s
+époque 17  perte 0.3581  NDCG@10 val 0.0351  paires faciles 0.322  1.6 s
+époque 18  perte 0.3566  NDCG@10 val 0.0352  paires faciles 0.322  1.6 s
+époque 19  perte 0.3561  NDCG@10 val 0.0354  paires faciles 0.323  1.6 s
+époque 20  perte 0.3548  NDCG@10 val 0.0354  paires faciles 0.323  1.6 s
+{'tag': 'bce-s1', 'model': 'two-tower', 'split': 'llo', 'loss': 'bce', 'logq': 0, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 1, 'best_epoch': 13, 'NDCG10_val': 0.0358, 'train_min': 0.6, 'R@10': 0.0664, 'NDCG@10': 0.0317, 'R@20': 0.1184, 'NDCG@20': 0.0447, 'HR@10_s100': 0.6626, 'avg_pop': 0.2242, 'coverage': 0.4811, 'pct_popular': 0.9136, 'dGAP_N': 0.5446, 'dGAP_D': 0.4317, 'dGAP_B': 0.371, 'R@20_tail': 0.0265}
+époque  1  perte 0.6787  NDCG@10 val 0.0108  paires faciles 0.095  2.0 s
+époque  2  perte 0.3470  NDCG@10 val 0.0147  paires faciles 0.268  1.7 s
+époque  3  perte 0.2922  NDCG@10 val 0.0193  paires faciles 0.314  1.7 s
+époque  4  perte 0.2696  NDCG@10 val 0.0204  paires faciles 0.332  1.7 s
+époque  5  perte 0.2563  NDCG@10 val 0.0240  paires faciles 0.339  1.6 s
+époque  6  perte 0.2471  NDCG@10 val 0.0272  paires faciles 0.344  1.6 s
+époque  7  perte 0.2399  NDCG@10 val 0.0270  paires faciles 0.346  1.6 s
+époque  8  perte 0.2352  NDCG@10 val 0.0283  paires faciles 0.347  1.7 s
+époque  9  perte 0.2311  NDCG@10 val 0.0302  paires faciles 0.348  1.7 s
+époque 10  perte 0.2281  NDCG@10 val 0.0307  paires faciles 0.348  1.7 s
+époque 11  perte 0.2250  NDCG@10 val 0.0294  paires faciles 0.349  1.7 s
+époque 12  perte 0.2217  NDCG@10 val 0.0341  paires faciles 0.350  1.7 s
+époque 13  perte 0.2188  NDCG@10 val 0.0343  paires faciles 0.350  1.7 s
+époque 14  perte 0.2174  NDCG@10 val 0.0351  paires faciles 0.351  1.7 s
+époque 15  perte 0.2156  NDCG@10 val 0.0344  paires faciles 0.352  1.7 s
+époque 16  perte 0.2142  NDCG@10 val 0.0317  paires faciles 0.351  1.7 s
+époque 17  perte 0.2131  NDCG@10 val 0.0335  paires faciles 0.351  1.6 s
+époque 18  perte 0.2106  NDCG@10 val 0.0350  paires faciles 0.352  1.6 s
+époque 19  perte 0.2099  NDCG@10 val 0.0357  paires faciles 0.352  1.6 s
+époque 20  perte 0.2086  NDCG@10 val 0.0357  paires faciles 0.353  1.6 s
+{'tag': 'bpr-s1', 'model': 'two-tower', 'split': 'llo', 'loss': 'bpr', 'logq': 0, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 1, 'best_epoch': 20, 'NDCG10_val': 0.0357, 'train_min': 0.56, 'R@10': 0.0637, 'NDCG@10': 0.031, 'R@20': 0.1154, 'NDCG@20': 0.044, 'HR@10_s100': 0.6513, 'avg_pop': 0.1701, 'coverage': 0.5866, 'pct_popular': 0.8264, 'dGAP_N': -0.0326, 'dGAP_D': 0.0799, 'dGAP_B': 0.1588, 'R@20_tail': 0.0391}
+époque  1  perte 7.2526  NDCG@10 val 0.0108  2.0 s
+époque  2  perte 6.4787  NDCG@10 val 0.0188  1.4 s
+époque  3  perte 6.3448  NDCG@10 val 0.0231  1.3 s
+époque  4  perte 6.2793  NDCG@10 val 0.0239  1.3 s
+époque  5  perte 6.2379  NDCG@10 val 0.0247  1.3 s
+époque  6  perte 6.2092  NDCG@10 val 0.0243  1.3 s
+époque  7  perte 6.1873  NDCG@10 val 0.0232  1.3 s
+époque  8  perte 6.1706  NDCG@10 val 0.0247  1.3 s
+époque  9  perte 6.1570  NDCG@10 val 0.0241  1.4 s
+époque 10  perte 6.1458  NDCG@10 val 0.0239  1.4 s
+époque 11  perte 6.1363  NDCG@10 val 0.0242  1.4 s
+époque 12  perte 6.1282  NDCG@10 val 0.0251  1.4 s
+époque 13  perte 6.1209  NDCG@10 val 0.0247  1.4 s
+époque 14  perte 6.1145  NDCG@10 val 0.0245  1.4 s
+époque 15  perte 6.1091  NDCG@10 val 0.0240  1.3 s
+époque 16  perte 6.1039  NDCG@10 val 0.0245  1.3 s
+époque 17  perte 6.0992  NDCG@10 val 0.0250  1.3 s
+époque 18  perte 6.0953  NDCG@10 val 0.0241  1.3 s
+époque 19  perte 6.0914  NDCG@10 val 0.0244  1.4 s
+époque 20  perte 6.0878  NDCG@10 val 0.0237  1.3 s
+{'tag': 'sm-s1', 'model': 'two-tower', 'split': 'llo', 'loss': 'softmax', 'logq': 0, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 1, 'best_epoch': 12, 'NDCG10_val': 0.0251, 'train_min': 0.46, 'R@10': 0.0459, 'NDCG@10': 0.0208, 'R@20': 0.0821, 'NDCG@20': 0.0299, 'HR@10_s100': 0.53, 'avg_pop': 0.047, 'coverage': 0.9906, 'pct_popular': 0.2175, 'dGAP_N': -0.8816, 'dGAP_D': -0.7542, 'dGAP_B': -0.4839, 'R@20_tail': 0.1099}
+époque  1  perte 7.3614  NDCG@10 val 0.0273  1.9 s
+époque  2  perte 6.4437  NDCG@10 val 0.0348  1.4 s
+époque  3  perte 6.3221  NDCG@10 val 0.0408  1.4 s
+époque  4  perte 6.2651  NDCG@10 val 0.0395  1.4 s
+époque  5  perte 6.2300  NDCG@10 val 0.0440  1.4 s
+époque  6  perte 6.2057  NDCG@10 val 0.0437  1.4 s
+époque  7  perte 6.1872  NDCG@10 val 0.0438  1.4 s
+époque  8  perte 6.1731  NDCG@10 val 0.0457  1.4 s
+époque  9  perte 6.1616  NDCG@10 val 0.0445  1.5 s
+époque 10  perte 6.1519  NDCG@10 val 0.0457  1.4 s
+époque 11  perte 6.1438  NDCG@10 val 0.0432  1.4 s
+époque 12  perte 6.1368  NDCG@10 val 0.0455  1.4 s
+époque 13  perte 6.1306  NDCG@10 val 0.0452  1.4 s
+époque 14  perte 6.1250  NDCG@10 val 0.0448  1.4 s
+époque 15  perte 6.1204  NDCG@10 val 0.0456  1.3 s
+époque 16  perte 6.1158  NDCG@10 val 0.0447  1.3 s
+époque 17  perte 6.1117  NDCG@10 val 0.0463  1.4 s
+époque 18  perte 6.1085  NDCG@10 val 0.0453  1.4 s
+époque 19  perte 6.1051  NDCG@10 val 0.0454  1.4 s
+époque 20  perte 6.1020  NDCG@10 val 0.0462  1.4 s
+{'tag': 'sm-logq-s1', 'model': 'two-tower', 'split': 'llo', 'loss': 'softmax', 'logq': 1, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 1, 'best_epoch': 17, 'NDCG10_val': 0.0463, 'train_min': 0.47, 'R@10': 0.0823, 'NDCG@10': 0.0397, 'R@20': 0.1401, 'NDCG@20': 0.0542, 'HR@10_s100': 0.6967, 'avg_pop': 0.1947, 'coverage': 0.5602, 'pct_popular': 0.8619, 'dGAP_N': 0.1311, 'dGAP_D': 0.2578, 'dGAP_B': 0.2663, 'R@20_tail': 0.0529}
+époque  1  perte 0.6848  NDCG@10 val 0.0128  paires faciles 0.087  2.0 s
+époque  2  perte 0.4709  NDCG@10 val 0.0207  paires faciles 0.245  1.6 s
+époque  3  perte 0.4240  NDCG@10 val 0.0232  paires faciles 0.291  1.6 s
+époque  4  perte 0.4032  NDCG@10 val 0.0266  paires faciles 0.309  1.6 s
+époque  5  perte 0.3915  NDCG@10 val 0.0275  paires faciles 0.317  1.6 s
+époque  6  perte 0.3839  NDCG@10 val 0.0306  paires faciles 0.319  1.7 s
+époque  7  perte 0.3782  NDCG@10 val 0.0311  paires faciles 0.322  1.6 s
+époque  8  perte 0.3746  NDCG@10 val 0.0309  paires faciles 0.321  1.7 s
+époque  9  perte 0.3713  NDCG@10 val 0.0302  paires faciles 0.322  1.7 s
+époque 10  perte 0.3689  NDCG@10 val 0.0328  paires faciles 0.322  1.7 s
+époque 11  perte 0.3660  NDCG@10 val 0.0331  paires faciles 0.323  1.8 s
+époque 12  perte 0.3647  NDCG@10 val 0.0325  paires faciles 0.321  1.7 s
+époque 13  perte 0.3632  NDCG@10 val 0.0320  paires faciles 0.321  1.8 s
+époque 14  perte 0.3615  NDCG@10 val 0.0352  paires faciles 0.322  1.7 s
+époque 15  perte 0.3605  NDCG@10 val 0.0333  paires faciles 0.322  1.8 s
+époque 16  perte 0.3590  NDCG@10 val 0.0337  paires faciles 0.322  1.7 s
+époque 17  perte 0.3577  NDCG@10 val 0.0345  paires faciles 0.323  1.7 s
+époque 18  perte 0.3572  NDCG@10 val 0.0347  paires faciles 0.323  1.7 s
+époque 19  perte 0.3558  NDCG@10 val 0.0341  paires faciles 0.322  1.7 s
+époque 20  perte 0.3559  NDCG@10 val 0.0345  paires faciles 0.322  1.8 s
+{'tag': 'bce-s2', 'model': 'two-tower', 'split': 'llo', 'loss': 'bce', 'logq': 0, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 2, 'best_epoch': 14, 'NDCG10_val': 0.0352, 'train_min': 0.57, 'R@10': 0.0626, 'NDCG@10': 0.03, 'R@20': 0.1093, 'NDCG@20': 0.0418, 'HR@10_s100': 0.6584, 'avg_pop': 0.2216, 'coverage': 0.4879, 'pct_popular': 0.9109, 'dGAP_N': 0.4561, 'dGAP_D': 0.4195, 'dGAP_B': 0.3795, 'R@20_tail': 0.0269}
+époque  1  perte 0.6798  NDCG@10 val 0.0111  paires faciles 0.095  2.1 s
+époque  2  perte 0.3492  NDCG@10 val 0.0168  paires faciles 0.268  1.6 s
+époque  3  perte 0.2925  NDCG@10 val 0.0223  paires faciles 0.312  1.6 s
+époque  4  perte 0.2689  NDCG@10 val 0.0221  paires faciles 0.331  1.6 s
+époque  5  perte 0.2557  NDCG@10 val 0.0246  paires faciles 0.338  1.6 s
+époque  6  perte 0.2462  NDCG@10 val 0.0265  paires faciles 0.344  1.6 s
+époque  7  perte 0.2393  NDCG@10 val 0.0292  paires faciles 0.347  1.6 s
+époque  8  perte 0.2349  NDCG@10 val 0.0285  paires faciles 0.347  1.5 s
+époque  9  perte 0.2307  NDCG@10 val 0.0289  paires faciles 0.348  1.5 s
+époque 10  perte 0.2273  NDCG@10 val 0.0308  paires faciles 0.350  1.5 s
+époque 11  perte 0.2233  NDCG@10 val 0.0318  paires faciles 0.350  1.6 s
+époque 12  perte 0.2211  NDCG@10 val 0.0305  paires faciles 0.351  1.6 s
+époque 13  perte 0.2200  NDCG@10 val 0.0304  paires faciles 0.350  1.6 s
+époque 14  perte 0.2174  NDCG@10 val 0.0307  paires faciles 0.351  1.6 s
+époque 15  perte 0.2160  NDCG@10 val 0.0299  paires faciles 0.351  1.6 s
+époque 16  perte 0.2140  NDCG@10 val 0.0326  paires faciles 0.352  1.6 s
+époque 17  perte 0.2127  NDCG@10 val 0.0322  paires faciles 0.352  1.6 s
+époque 18  perte 0.2113  NDCG@10 val 0.0322  paires faciles 0.352  1.6 s
+époque 19  perte 0.2093  NDCG@10 val 0.0336  paires faciles 0.352  1.7 s
+époque 20  perte 0.2093  NDCG@10 val 0.0345  paires faciles 0.352  1.7 s
+{'tag': 'bpr-s2', 'model': 'two-tower', 'split': 'llo', 'loss': 'bpr', 'logq': 0, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 2, 'best_epoch': 20, 'NDCG10_val': 0.0345, 'train_min': 0.54, 'R@10': 0.0621, 'NDCG@10': 0.0318, 'R@20': 0.1127, 'NDCG@20': 0.0445, 'HR@10_s100': 0.6497, 'avg_pop': 0.1695, 'coverage': 0.5893, 'pct_popular': 0.8198, 'dGAP_N': -0.0495, 'dGAP_D': 0.0833, 'dGAP_B': 0.146, 'R@20_tail': 0.0456}
+époque  1  perte 7.2615  NDCG@10 val 0.0095  1.8 s
+époque  2  perte 6.4838  NDCG@10 val 0.0188  1.3 s
+époque  3  perte 6.3491  NDCG@10 val 0.0226  1.3 s
+époque  4  perte 6.2825  NDCG@10 val 0.0229  1.3 s
+époque  5  perte 6.2409  NDCG@10 val 0.0237  1.3 s
+époque  6  perte 6.2117  NDCG@10 val 0.0248  1.4 s
+époque  7  perte 6.1899  NDCG@10 val 0.0258  1.4 s
+époque  8  perte 6.1728  NDCG@10 val 0.0261  1.4 s
+époque  9  perte 6.1592  NDCG@10 val 0.0260  1.4 s
+époque 10  perte 6.1475  NDCG@10 val 0.0256  1.4 s
+époque 11  perte 6.1380  NDCG@10 val 0.0255  1.4 s
+époque 12  perte 6.1296  NDCG@10 val 0.0249  1.4 s
+époque 13  perte 6.1225  NDCG@10 val 0.0253  1.4 s
+époque 14  perte 6.1161  NDCG@10 val 0.0251  1.4 s
+époque 15  perte 6.1103  NDCG@10 val 0.0251  1.3 s
+époque 16  perte 6.1053  NDCG@10 val 0.0258  1.3 s
+époque 17  perte 6.1006  NDCG@10 val 0.0260  1.3 s
+époque 18  perte 6.0963  NDCG@10 val 0.0257  1.3 s
+époque 19  perte 6.0925  NDCG@10 val 0.0258  1.1 s
+époque 20  perte 6.0889  NDCG@10 val 0.0253  1.0 s
+{'tag': 'sm-s2', 'model': 'two-tower', 'split': 'llo', 'loss': 'softmax', 'logq': 0, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 2, 'best_epoch': 8, 'NDCG10_val': 0.0261, 'train_min': 0.45, 'R@10': 0.0419, 'NDCG@10': 0.0206, 'R@20': 0.077, 'NDCG@20': 0.0294, 'HR@10_s100': 0.5265, 'avg_pop': 0.0478, 'coverage': 0.997, 'pct_popular': 0.2219, 'dGAP_N': -0.88, 'dGAP_D': -0.7488, 'dGAP_B': -0.4789, 'R@20_tail': 0.1062}
+époque  1  perte 7.3660  NDCG@10 val 0.0279  1.9 s
+époque  2  perte 6.4444  NDCG@10 val 0.0362  1.4 s
+époque  3  perte 6.3225  NDCG@10 val 0.0412  1.5 s
+époque  4  perte 6.2653  NDCG@10 val 0.0425  1.4 s
+époque  5  perte 6.2305  NDCG@10 val 0.0424  1.5 s
+époque  6  perte 6.2064  NDCG@10 val 0.0438  1.4 s
+époque  7  perte 6.1883  NDCG@10 val 0.0456  1.4 s
+époque  8  perte 6.1741  NDCG@10 val 0.0453  1.4 s
+époque  9  perte 6.1627  NDCG@10 val 0.0455  1.4 s
+époque 10  perte 6.1528  NDCG@10 val 0.0448  1.5 s
+époque 11  perte 6.1447  NDCG@10 val 0.0443  1.4 s
+époque 12  perte 6.1375  NDCG@10 val 0.0444  1.4 s
+époque 13  perte 6.1315  NDCG@10 val 0.0430  1.4 s
+époque 14  perte 6.1260  NDCG@10 val 0.0459  1.4 s
+époque 15  perte 6.1211  NDCG@10 val 0.0452  1.4 s
+époque 16  perte 6.1168  NDCG@10 val 0.0455  1.4 s
+époque 17  perte 6.1126  NDCG@10 val 0.0443  1.4 s
+époque 18  perte 6.1090  NDCG@10 val 0.0446  1.4 s
+époque 19  perte 6.1057  NDCG@10 val 0.0460  1.4 s
+époque 20  perte 6.1026  NDCG@10 val 0.0446  1.4 s
+{'tag': 'sm-logq-s2', 'model': 'two-tower', 'split': 'llo', 'loss': 'softmax', 'logq': 1, 'features': 0, 'tau': 0.1, 'dim': 64, 'seed': 2, 'best_epoch': 19, 'NDCG10_val': 0.046, 'train_min': 0.48, 'R@10': 0.0816, 'NDCG@10': 0.0397, 'R@20': 0.1401, 'NDCG@20': 0.0543, 'HR@10_s100': 0.6985, 'avg_pop': 0.1951, 'coverage': 0.5615, 'pct_popular': 0.8656, 'dGAP_N': 0.1494, 'dGAP_D': 0.2562, 'dGAP_B': 0.2691, 'R@20_tail': 0.0513}

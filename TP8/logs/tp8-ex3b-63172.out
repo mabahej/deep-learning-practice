@@ -1,0 +1,9 @@
+3706 films, D = 64, 6040 requêtes, jusqu'à 2313 films déjà vus par utilisateur
+listes identiques à torch.topk : 1.0000 des utilisateurs ; Recall@10 FAISS 0.0790
+latence : 558.4 ms pour 6040 requêtes en un lot (92.4 µs par requête) ; 0.297 ms pour une requête seule (k = 2323, 4 fils)
+IVF nlist=64 nprobe=  1 : rappel de l'index 0.4183, 2.7 µs par requête
+IVF nlist=64 nprobe=  2 : rappel de l'index 0.6316, 2.7 µs par requête
+IVF nlist=64 nprobe=  4 : rappel de l'index 0.8217, 2.6 µs par requête
+IVF nlist=64 nprobe=  8 : rappel de l'index 0.9315, 2.4 µs par requête
+IVF nlist=64 nprobe= 16 : rappel de l'index 0.9835, 2.4 µs par requête
+IVF nlist=64 nprobe= 64 : rappel de l'index 1.0000, 6.7 µs par requête
