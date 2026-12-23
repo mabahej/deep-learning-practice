@@ -1,0 +1,4 @@
+work/
+runs/
+*.pt
+__pycache__/
